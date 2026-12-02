@@ -1,0 +1,82 @@
+
+/* STILE GENERALE */
+
+.app {
+  font-family: Arial, sans-serif;
+  color: #222;
+}
+
+/* CONTENITORE PRINCIPALE */
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* SEZIONI DEGLI ESERCIZI */
+
+.sezione {
+  padding: 25px;
+  margin-bottom: 25px;
+  background-color: #f5f5f5;
+  border-radius: 12px;
+}
+
+/* TITOLI */
+
+h1 {
+  color: #2563eb;
+}
+
+h2 {
+  color: #333;
+}
+
+/* IMMAGINE */
+
+.immagine {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+  display: block;
+  margin-top: 15px;
+}
+
+/* PULSANTI */
+
+button {
+  padding: 10px 16px;
+  margin: 5px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #2563eb;
+  color: white;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+/* HEADER E FOOTER */
+
+header {
+  background-color: #1e293b;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+header nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+}
+
+footer {
+  background-color: #1e293b;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
