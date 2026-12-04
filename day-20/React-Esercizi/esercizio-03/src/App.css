@@ -1,0 +1,216 @@
+
+/* 
+   STILE GENERALE DELL'APPLICAZIONE
+ */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #e2e8f0;
+  color: #172033;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* 
+   CONTENITORE PRINCIPALE
+ */
+
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #1e293b;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+/*
+   SEZIONI DEGLI ESERCIZI
+ */
+
+section {
+  padding: 20px;
+  margin: 20px 0;
+  background-color: #f1f5f9;
+  color: #172033;
+  border-radius: 12px;
+}
+
+/* 
+   INPUT
+ */
+
+input {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+/* 
+   PULSANTI
+ */
+
+button {
+  padding: 10px 15px;
+  margin: 5px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #2563eb;
+  color: white;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+button:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+}
+
+/* 
+   LISTA DELLA SPESA
+*/
+
+li {
+  margin: 12px 0;
+}
+
+/* 
+   TABELLA UTENTI - ESERCIZIO 3.4
+ */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  color: #172033;
+}
+
+th,
+td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+th {
+  background-color: #e2e8f0;
+}
+
+/* 
+   CARD PRODOTTI - ESERCIZIO 3.5
+ */
+
+.prodotti-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+}
+
+.card img {
+  max-width: 100%;
+  height: 130px;
+  object-fit: contain;
+}
+
+/* 
+   TEMA CHIARO - ESERCIZIO 3.6
+ */
+
+.app {
+  min-height: 300px;
+  padding: 25px;
+  border-radius: 12px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.app.light {
+  background-color: #f1f5f9;
+  color: #172033;
+}
+
+/* 
+   TEMA SCURO - ESERCIZIO 3.6
+ */
+
+.app.dark {
+  background-color: #202938;
+  color: white;
+}
+
+.card-light {
+  background-color: white;
+  color: #172033;
+}
+
+.card-dark {
+  background-color: #334155;
+  color: white;
+}
+
+/* 
+   HEADER - ESERCIZIO 3.6
+ */
+
+.app header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* 
+   RESPONSIVE
+*/
+
+@media (max-width: 600px) {
+
+  .container {
+    padding: 12px;
+  }
+
+  section {
+    padding: 15px;
+  }
+
+  .prodotti-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  table {
+    font-size: 12px;
+  }
+
+}
