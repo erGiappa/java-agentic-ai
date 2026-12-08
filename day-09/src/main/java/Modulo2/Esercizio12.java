@@ -1,3 +1,5 @@
+package Modulo2;
+
 import java.sql.*;
 
 public class Esercizio12 {

@@ -1,4 +1,4 @@
-package com.ergiappa;
+package Modulo1;
 
 import java.sql.Connection;
 import java.sql.DriverManager;

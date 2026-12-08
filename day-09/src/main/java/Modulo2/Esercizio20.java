@@ -1,4 +1,4 @@
-package Esercizio20;
+package Modulo2;
 
 import java.sql.*;
 
